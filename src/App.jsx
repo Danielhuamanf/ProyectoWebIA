@@ -17,6 +17,7 @@ import Profile from './pages/general/login/components/Profile';
 import { HistorialCliente } from './pages/panels/Administrador/Reportes/componentes/RCliente/Historial';
 import { ReporteStock } from './pages/panels/Administrador/Reportes/componentes/RInventario/ReporteStock';
 import { DashboardAdm } from './pages/panels/Administrador/Dashboard/Dashboard';
+import Chatbot from './components/Chatbot';
 
 function App() {
   return (
@@ -49,6 +50,7 @@ function App() {
         </Routes>
       </Router>
       <Toaster />
+      <Chatbot />
     </div>
   );
 }
